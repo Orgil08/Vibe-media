@@ -25,7 +25,7 @@ const team = [
 
 export default function Team() {
   return (
-    <section id="team" className="py-28 bg-dark">
+    <section id="team" className="pt-28 pb-10 bg-dark">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Header */}
@@ -33,7 +33,7 @@ export default function Team() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-20 text-center"
+          className="mb-16 text-center"
         >
           <h2 className="text-4xl md:text-6xl font-display font-bold text-white">
             Манай хамт олон
@@ -52,9 +52,7 @@ export default function Team() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="relative"
             >
-              {/* Card */}
               <div className="group relative h-[420px] rounded-3xl overflow-hidden shadow-xl">
 
                 {/* Image */}
@@ -62,24 +60,22 @@ export default function Team() {
                   src={member.image}
                   alt={member.name}
                   className="absolute inset-0 w-full h-full object-cover
-                    transition-all duration-500 ease-out
-                    group-hover:scale-110
-                    group-hover:brightness-110"
+                    transition-all duration-500
+                    group-hover:scale-110"
                 />
 
                 {/* Overlay */}
-                <div className="absolute inset-0 bg-black/50 transition-all duration-500 group-hover:bg-black/20"></div>
+                <div className="absolute inset-0 bg-black/50 group-hover:bg-black/20 transition-all duration-500" />
 
                 {/* Text */}
-                <div className="absolute inset-0 flex flex-col justify-end p-8 transition-all duration-500 group-hover:translate-y-[-6px]">
+                <div className="absolute inset-0 flex flex-col justify-end p-8">
                   <h3 className="text-3xl font-bold text-white">
                     {member.name}
                   </h3>
                   <p className="text-white/80 mt-1">
                     {member.role}
                   </p>
-
-                  <div className="w-12 h-[2px] bg-white mt-4 transition-all duration-500 group-hover:w-20"></div>
+                  <div className="w-12 h-[2px] bg-white mt-4 group-hover:w-20 transition-all duration-500" />
                 </div>
 
               </div>

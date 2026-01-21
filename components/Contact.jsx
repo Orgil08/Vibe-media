@@ -53,7 +53,7 @@ const Contact = () => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="pt-28 pb-16 min-h-screen bg-dark"
+      className="pt-24 pb-24 bg-dark"
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-24 items-stretch">
